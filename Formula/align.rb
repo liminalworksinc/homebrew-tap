@@ -4,16 +4,16 @@
 class Align < Formula
   desc "Keep every coding agent on the approved plan"
   homepage "https://github.com/liminalworksinc/align"
-  url "https://github.com/liminalworksinc/align/releases/download/agent-v0.3.0/liminal-align-agent-0.3.0.tgz"
-  sha256 "8e82c5c4b773fd19f8fc7f7a1869c35734d9b0a5451ff537fb54d9ea3ac33294"
+  url "https://github.com/liminalworksinc/align/releases/download/agent-v0.4.0/liminal-align-agent-0.4.0.tgz"
+  sha256 "346f09d35f067578003940543a187e7707fc0329688cafbdf8086aa6a4fa82b7"
   license "MIT"
 
   depends_on "node@24"
 
   on_macos do
     resource "confirm-helper" do
-      url "https://github.com/liminalworksinc/align/releases/download/agent-v0.3.0/align-confirm-helper-0.3.0-darwin-universal.tar.gz"
-      sha256 "fd8448aae1ada0626fddd17fd5abd1313d6ac636b03e8ea39b6a432432dcfe0e"
+      url "https://github.com/liminalworksinc/align/releases/download/agent-v0.4.0/align-confirm-helper-0.4.0-darwin-universal.tar.gz"
+      sha256 "4d23354d5672d2868ef67d7b3e13f7e6d347534272f71129faf6b5abd5850188"
     end
   end
 
